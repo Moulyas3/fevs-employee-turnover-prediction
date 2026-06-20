@@ -1,0 +1,27 @@
+# Raw data — the FEVS CSVs are ~140 MB each and exceed GitHub's file-size
+# limit. Download them from OPM (see the README) and put them where the
+# notebooks expect to find them.
+*.csv
+
+# Academic process documents — kept on my machine, not published here.
+MSc Thesis/
+Meeting Minutes/
+Project Proposal/
+ReadMe.docx
+
+# Microsoft Office lock/temp files
+~$*
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS clutter
+.DS_Store
+Thumbs.db
